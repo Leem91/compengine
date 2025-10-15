@@ -1,6 +1,6 @@
-# PythonAnywhere Web App
+# CompEngine
 
-This repository contains the code for a web application deployed on PythonAnywhere.
+This repository contains the code for a computational engine web application deployed on PythonAnywhere.
 
 ## Description
 
